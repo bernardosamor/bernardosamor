@@ -20,7 +20,7 @@ Projeto de pipeline integrando 3 plataformas diferentes. Cruzamento de dados de 
 - **Tech stack:** MySQL, Power BI & Python
 - **Resultado:** A matriz de atratividade indica o bairro Belvedere como ponto atrativo, payback de 8,42 anos (1,44x menor que a média) e custo de m2 ~R$ 10.270,00. Se destaca mesmo no Top 5 menores tempos de payback por conta do seu menor custo de m2, mas principalmente, menor concorrência local com outros imóveis dentro dos elegíveis no Top 5.
 
-### [📊 Análise de LTV e Churn em E-commerce Olist:](https://github.com/bernardosamor/-E-Commerce-Logistics-Churn-Analysis-Olist-Dataset)
+### [📊 Impacto de atraso em avaliação e retenção de clientes em E-commerce Olist:](https://github.com/bernardosamor/-E-Commerce-Logistics-Churn-Analysis-Olist-Dataset)
 Dashboard desenvolvido em cadeia ETL integrando SQL e Power BI para realizar diagnóstico de operação logística e financeira de exemplo no segmento de E-commerce nacional. 
 - **Tech stack:** SQL, Power BI.
 - **Resultado:** Diagnóstico de E-commerce apontou danos irreparáveis a projeção econômica da empresa ao lidar com atrasos na entrega de produtos a seus clientes. Impactos destacáveis são Churn de 97,58% dos clientes que já sofreram com atraso e R$ 985,82 mil retidos em faturamento de pedidos atrasados.
